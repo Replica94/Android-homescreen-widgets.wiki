@@ -9,3 +9,7 @@ Widgets typically fall into four different categories: Information, Collection, 
 ## Limitations
 
 When designing a widget, there are a couple limitations that should be kept in mind. Because widgets live on the home screen the only available gestures are touch and vertical swipe. This also limits the available UI building blocks for widgets.
+
+## Creating a widget
+
+The basics needed to create a widget are: AppWidgetProviderInfo object, AppWidgetProvider class implementation and View layout. AppWidgetProviderInfo provides metadata for the widget and is defined in XML. The View layout defines the initial layout of the widget and is also defined in XML. The AppWidgetProvider class allows you to programmatically interface with the widget. Additionally an App widget configuration activity can be implemented. This activity allows the user to configure the widget when creating it.
