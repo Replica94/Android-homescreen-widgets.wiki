@@ -1,6 +1,6 @@
 # Widgets
 
-Widgets are an aspect of the phones home screen customization. They offer a quick view of an app's most important data and features from the home screen. Widgets can be moved across the panels on the home screen and resized to change the amount of information to be displayed.
+Widgets are an aspect of the phones home screen customization. They offer a quick view of an app's most important data and features from the home screen. Widgets can be moved across the panels on the home screen and resized to change the amount of information to be displayed. Widgets were originally released in Android 1.5 and were massively upgraded in 3.0 and 3.1
 
 ## Widget types
 
